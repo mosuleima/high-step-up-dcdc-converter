@@ -71,7 +71,7 @@ Diode current after adding the snubber:
 | SRR1205-500YL inductor (50 µH) | L2 to L4 | 3 |
 | Ceramic capacitors (X5R/X7R) | C1 to C12 | 12 |
 
-The OrCAD project and the full BOM are in [`design-files/`](design-files/).
+The OrCAD schematic (.DSN) and the full BOM with footprints are in [`design-files/`](design-files/).
 
 ## What I learned
 

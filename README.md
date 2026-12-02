@@ -2,7 +2,7 @@
 
 A multi-stage (extended) boost converter that steps 5 V up to 50 V, a gain of 10. Designed and simulated in LTspice and OrCAD/PSpice, with GaN switches, a gate driver and RC snubbers. The design reached 85% simulated efficiency.
 
-Technion PEARL project (Project A), Jan to Jun 2024, with SolarEdge engineers as mentors. Two-person team: me and my teammate Salah.
+Technion PEARL project (Project A), Jan to Jun 2024, with SolarEdge engineers as mentors. Two-person team: me and a teammate.
 The project ended with the OrCAD schematic, BOM and PCB footprints. No board was built.
 
 ![OrCAD schematic](images/orcad-schematic.png)
@@ -13,7 +13,7 @@ The project ended with the OrCAD schematic, BOM and PCB footprints. No board was
 - Built the LTspice models and ran the simulations.
 - Found and fixed the problems in simulation: output overshoot, voltage spikes on the diodes and switch, and an output voltage that missed 50 V.
 - Moved the design to GaN switches and added the gate driver and snubbers.
-- Shared component selection, the OrCAD schematic, the BOM and the footprints with Salah.
+- Shared component selection, the OrCAD schematic, the BOM and the footprints with my teammate.
 
 ## Specification
 
